@@ -1,8 +1,15 @@
-export interface Todo {
+export interface Task {
   id: number;
-  content: string;
+  title: string;
+  checked: boolean;
+  price: number;
 }
-
-export interface Meta {
-  totalCount: number;
+export interface ServiceDetail {
+  id: number;
+  name: string;
+  slug_name: string;
+  description: string;
+  tasks: Array<Task>;
+  icon: string;
+  general_price: number;
 }
