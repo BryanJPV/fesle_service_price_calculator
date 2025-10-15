@@ -12,6 +12,11 @@
           <div class="row items-center text-bold">${{ service.general_price }}</div>
         </q-item-section>
       </template>
+      <span
+        class="q-px-md"
+        v-html="service.description"
+        style="display: block; text-align: justify"
+      ></span>
       <TaskItem
         v-for="task in service.tasks"
         :key="task.id"

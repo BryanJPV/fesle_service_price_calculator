@@ -12,6 +12,20 @@
     <q-item-section>
       <q-item-label :class="{ 'text-strike': !localChecked, 'text-bold': localChecked }">
         {{ task.title }}
+        <q-btn
+          size="md"
+          round
+          unelevated
+          dense
+          icon="fas fa-info-circle"
+          color="white"
+          text-color="black"
+          :class="{ 'q-ml-sm': !localChecked }"
+        >
+          <q-tooltip anchor="center right" self="center left" :offset="[10, 10]">
+            <span v-html="task.description" style="display: block; text-align: justify"></span>
+          </q-tooltip>
+        </q-btn>
       </q-item-label>
     </q-item-section>
     <q-space />

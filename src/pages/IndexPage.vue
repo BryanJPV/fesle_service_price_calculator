@@ -81,19 +81,45 @@ const services = ref<ServiceDetail[]>([
     id: 1,
     name: 'Landing Page',
     slug_name: 'landing_page',
-    description: 'Diseño y desarrollo de una página de aterrizaje atractiva y funcional.',
+    description: `Transformamos tus ideas en Aplicaciones Web totalmente personalizadas en los requerimientos de tus ideas a crear o para digitalizar tu Emprendimiento tradicional y rudimentario. Ya sea que necesites una Aplicación o Plataforma creada desde cero o Agregar nuevas funciones a una ya existente, nuestro equipo se encarga de diseñar y desarrollar soluciones robustas, escalables y seguras.
+    <br />
+    Podemos ayudarte con aplicaciones para Gestión interna (inventarios, ventas, recursos humanos, logística), Sistemas de Administración (servicios, creación de contenido para terceros), Plataformas en línea (tiendas virtuales, reservas de citas, paneles de clientes), o Soluciones especializadas con funciones como seguridad avanzada, reportes automatizados, auditorías, contabilidad y mucho más. Nuestro enfoque es ofrecerte una herramienta digital que se adapte exactamente a tu negocio y crezca contigo.`,
     tasks: [
       {
         id: 1,
-        title: 'Enviar informe mensual',
+        title: 'Autenticación de Usuarios (Login/Registro)',
         checked: false,
         price: 300,
+        description: `Transformamos tus ideas en Aplicaciones Web totalmente personalizadas en los requerimientos de tus ideas a crear o para digitalizar tu Emprendimiento tradicional y rudime
+        <br />
+        Podemos ayudarte con aplicaciones para Gestión interna (inventarios, ventas, recursos humanos, logística), Sistemas de Administra`,
       },
       {
         id: 2,
-        title: 'Reunión con el cliente',
+        title: 'Gestión básica de Usuarios y Roles',
         checked: true,
         price: 300,
+        description: `Transformamos tus ideas en Aplicaciones Web totalmente personalizadas en los requerimientos de tus ideas a crear o para digitalizar tu Emprendimiento tradicional y rudime
+        <br />
+        Podemos ayudarte con aplicaciones para Gestión interna (inventarios, ventas, recursos humanos, logística), Sistemas de Administra`,
+      },
+      {
+        id: 3,
+        title: 'Registro y auditoría de actividad (Logs para Auditoria)',
+        checked: true,
+        price: 300,
+        description: `Transformamos tus ideas en Aplicaciones Web totalmente personalizadas en los requerimientos de tus ideas a crear o para digitalizar tu Emprendimiento tradicional y rudime
+        <br />
+        Podemos ayudarte con aplicaciones para Gestión interna (inventarios, ventas, recursos humanos, logística), Sistemas de Administra`,
+      },
+      {
+        id: 4,
+        title: 'Seguridad básica (Encriptación, Validaciones)',
+        checked: true,
+        price: 300,
+        description: `Transformamos tus ideas en Aplicaciones Web totalmente personalizadas en los requerimientos de tus ideas a crear o para digitalizar tu Emprendimiento tradicional y rudime
+        <br />
+        Podemos ayudarte con aplicaciones para Gestión interna (inventarios, ventas, recursos humanos, logística), Sistemas de Administra`,
       },
     ],
     icon: 'work',
@@ -110,12 +136,18 @@ const services = ref<ServiceDetail[]>([
         title: 'Comprar víveres',
         checked: false,
         price: 300,
+        description: `Transformamos tus ideas en Aplicaciones Web totalmente personalizadas en los requerimientos de tus ideas a crear o para digitalizar tu Emprendimiento tradicional y rudime
+        <br />
+        Podemos ayudarte con aplicaciones para Gestión interna (inventarios, ventas, recursos humanos, logística), Sistemas de Administra`,
       },
       {
         id: 4,
         title: 'Llamar al dentista',
         checked: false,
         price: 300,
+        description: `Transformamos tus ideas en Aplicaciones Web totalmente personalizadas en los requerimientos de tus ideas a crear o para digitalizar tu Emprendimiento tradicional y rudime
+        <br />
+        Podemos ayudarte con aplicaciones para Gestión interna (inventarios, ventas, recursos humanos, logística), Sistemas de Administra`,
       },
     ],
     icon: 'work',
@@ -128,16 +160,40 @@ const services = ref<ServiceDetail[]>([
     description: 'Diseño y desarrollo de una página de aterrizaje atractiva y funcional.',
     tasks: [
       {
-        id: 3,
-        title: 'Comprar víveres',
+        id: 1,
+        title: 'Autenticación de Usuarios (Login/Registro)',
         checked: false,
         price: 300,
+        description: `Transformamos tus ideas en Aplicaciones Web totalmente personalizadas en los requerimientos de tus ideas a crear o para digitalizar tu Emprendimiento tradicional y rudime
+        <br />
+        Podemos ayudarte con aplicaciones para Gestión interna (inventarios, ventas, recursos humanos, logística), Sistemas de Administra`,
+      },
+      {
+        id: 2,
+        title: 'Gestión básica de Usuarios y Roles',
+        checked: true,
+        price: 300,
+        description: `Transformamos tus ideas en Aplicaciones Web totalmente personalizadas en los requerimientos de tus ideas a crear o para digitalizar tu Emprendimiento tradicional y rudime
+        <br />
+        Podemos ayudarte con aplicaciones para Gestión interna (inventarios, ventas, recursos humanos, logística), Sistemas de Administra`,
+      },
+      {
+        id: 3,
+        title: 'Registro y auditoría de actividad (Logs para Auditoria)',
+        checked: true,
+        price: 300,
+        description: `Transformamos tus ideas en Aplicaciones Web totalmente personalizadas en los requerimientos de tus ideas a crear o para digitalizar tu Emprendimiento tradicional y rudime
+        <br />
+        Podemos ayudarte con aplicaciones para Gestión interna (inventarios, ventas, recursos humanos, logística), Sistemas de Administra`,
       },
       {
         id: 4,
-        title: 'Llamar al dentista',
-        checked: false,
+        title: 'Seguridad básica (Encriptación, Validaciones)',
+        checked: true,
         price: 300,
+        description: `Transformamos tus ideas en Aplicaciones Web totalmente personalizadas en los requerimientos de tus ideas a crear o para digitalizar tu Emprendimiento tradicional y rudime
+        <br />
+        Podemos ayudarte con aplicaciones para Gestión interna (inventarios, ventas, recursos humanos, logística), Sistemas de Administra`,
       },
     ],
     icon: 'work',
@@ -150,16 +206,40 @@ const services = ref<ServiceDetail[]>([
     description: 'Diseño y desarrollo de una página de aterrizaje atractiva y funcional.',
     tasks: [
       {
-        id: 3,
-        title: 'Comprar víveres',
+        id: 7,
+        title: 'Diseño de Endpoints generales (CRUD)',
         checked: false,
         price: 300,
+        description: `Transformamos tus ideas en Aplicaciones Web totalmente personalizadas en los requerimientos de tus ideas a crear o para digitalizar tu Emprendimiento tradicional y rudime
+        <br />
+        Podemos ayudarte con aplicaciones para Gestión interna (inventarios, ventas, recursos humanos, logística), Sistemas de Administra`,
       },
       {
-        id: 4,
-        title: 'Llamar al dentista',
+        id: 8,
+        title: 'Documentación inicial y publicación de la misma (Docusaurus)',
         checked: false,
         price: 300,
+        description: `Transformamos tus ideas en Aplicaciones Web totalmente personalizadas en los requerimientos de tus ideas a crear o para digitalizar tu Emprendimiento tradicional y rudime
+        <br />
+        Podemos ayudarte con aplicaciones para Gestión interna (inventarios, ventas, recursos humanos, logística), Sistemas de Administra`,
+      },
+      {
+        id: 8,
+        title: 'Módulo de Seguridad (tokens, validaciones)',
+        checked: false,
+        price: 300,
+        description: `Transformamos tus ideas en Aplicaciones Web totalmente personalizadas en los requerimientos de tus ideas a crear o para digitalizar tu Emprendimiento tradicional y rudime
+        <br />
+        Podemos ayudarte con aplicaciones para Gestión interna (inventarios, ventas, recursos humanos, logística), Sistemas de Administra`,
+      },
+      {
+        id: 8,
+        title: 'Logs/Auditoria de peticiones y errores',
+        checked: false,
+        price: 300,
+        description: `Transformamos tus ideas en Aplicaciones Web totalmente personalizadas en los requerimientos de tus ideas a crear o para digitalizar tu Emprendimiento tradicional y rudime
+        <br />
+        Podemos ayudarte con aplicaciones para Gestión interna (inventarios, ventas, recursos humanos, logística), Sistemas de Administra`,
       },
     ],
     icon: 'work',
@@ -172,16 +252,32 @@ const services = ref<ServiceDetail[]>([
     description: 'Diseño y desarrollo de una página de aterrizaje atractiva y funcional.',
     tasks: [
       {
-        id: 3,
-        title: 'Comprar víveres5',
+        id: 9,
+        title: 'Análisis de ecosistema actual',
         checked: false,
         price: 300,
+        description: `Transformamos tus ideas en Aplicaciones Web totalmente personalizadas en los requerimientos de tus ideas a crear o para digitalizar tu Emprendimiento tradicional y rudime
+        <br />
+        Podemos ayudarte con aplicaciones para Gestión interna (inventarios, ventas, recursos humanos, logística), Sistemas de Administra`,
       },
       {
-        id: 4,
-        title: 'Llamar al dentista',
+        id: 10,
+        title: 'Diseño de arquitectura integral',
         checked: false,
         price: 300,
+        description: `Transformamos tus ideas en Aplicaciones Web totalmente personalizadas en los requerimientos de tus ideas a crear o para digitalizar tu Emprendimiento tradicional y rudime
+        <br />
+        Podemos ayudarte con aplicaciones para Gestión interna (inventarios, ventas, recursos humanos, logística), Sistemas de Administra`,
+      },
+      {
+        id: 10,
+        title:
+          'Integración con Landing Page de captación de clientes, chats de servicio al cliente, etc.',
+        checked: false,
+        price: 300,
+        description: `Transformamos tus ideas en Aplicaciones Web totalmente personalizadas en los requerimientos de tus ideas a crear o para digitalizar tu Emprendimiento tradicional y rudime
+        <br />
+        Podemos ayudarte con aplicaciones para Gestión interna (inventarios, ventas, recursos humanos, logística), Sistemas de Administra`,
       },
     ],
     icon: 'work',

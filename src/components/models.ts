@@ -3,6 +3,7 @@ export interface Task {
   title: string;
   checked: boolean;
   price: number;
+  description: string;
 }
 export interface ServiceDetail {
   id: number;
